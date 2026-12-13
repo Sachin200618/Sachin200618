@@ -36,4 +36,3 @@ Full-Stack Web Developer focused on **MERN Stack**, **Java**, **SQL**, and **Gen
 ### 📫 Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/sachin-ssharma](https://linkedin.com/in/sachin-ssharma)
-- **Email:** [sachinbhardwaj04383@gmail.com](mailto:sachinbhardwaj04383@gmail.com)
